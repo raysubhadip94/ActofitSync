@@ -46,7 +46,7 @@ It forces a login that always fails, and even after bypassing login there is no 
 
 ### Download
 
-**[Download Actofit Sync_1.0.0_initial_release.apk](https://github.com/raysubhadip94/ActofitSync/releases/latest)**
+**[Download Actofit Sync_1.0.1_latest_release.apk](https://github.com/raysubhadip94/ActofitSync/releases/latest)**
 
 > After installing, allow **Bluetooth** and **Location** permissions.
 
